@@ -1,13 +1,13 @@
 # Lesson 66 - C# Version 11.0 AI-Powered Learning Prompts
 
-Role Definition for This Lesson
+## Role Definition for This Lesson
 
 Your AI assistant acts as a Language Hardener.
 
 It helps you reason about illegal states, expressible intent, and compile-time guarantees rather than surface syntax.
 ________________________________________
 
-Practice Prompt 1: Correctness by Default (The Big Idea)
+### Practice Prompt 1: Correctness by Default (The Big Idea)
 
 Ask your AI assistant:
 
@@ -28,7 +28,7 @@ Outcome:
 You should be able to explain why C# 11 reduces classes of bugs, not just individual bugs.
 ________________________________________
 
-Practice Prompt 2: The Generic Math Barrier
+### Practice Prompt 2: The Generic Math Barrier
 
 Ask your AI assistant:
 
@@ -53,7 +53,7 @@ Outcome:
 You should understand why generic math is foundational capability, not convenience syntax.
 ________________________________________
 
-Practice Prompt 3: Thinking in Algorithms, Not Types
+### Practice Prompt 3: Thinking in Algorithms, Not Types
 
 Ask your AI assistant:
 
@@ -72,7 +72,7 @@ Outcome:
 You should start thinking in algorithms over constraints, not concrete numeric types.
 ________________________________________
 
-Practice Prompt 4: Required Members and Honest Objects
+### Practice Prompt 4: Required Members and Honest Objects
 
 Ask your AI assistant:
 
@@ -93,7 +93,7 @@ Outcome:
 You should be able to explain how object validity becomes explicit and verifiable.
 ________________________________________
 
-Practice Prompt 5: Struct Safety and Default Values
+### Practice Prompt 5: Struct Safety and Default Values
 
 Ask your AI assistant:
 
@@ -114,7 +114,7 @@ Outcome:
 You should understand why safer defaults matter even when code “compiles fine.”
 ________________________________________
 
-Practice Prompt 6: List Patterns as Data Validation
+### Practice Prompt 6: List Patterns as Data Validation
 
 Ask your AI assistant:
 
@@ -135,7 +135,7 @@ Outcome:
 You should see pattern matching as data reasoning, not syntax sugar.
 ________________________________________
 
-Practice Prompt 7: Strings That Look Like Strings
+### Practice Prompt 7: Strings That Look Like Strings
 
 Ask your AI assistant:
 
@@ -160,7 +160,7 @@ Outcome:
 You should understand why strings become clearer and faster in C# 11.
 ________________________________________
 
-Practice Prompt 8: Encapsulation at Scale
+### Practice Prompt 8: Encapsulation at Scale
 
 Ask your AI assistant:
 
@@ -181,7 +181,7 @@ Outcome:
 You should be able to articulate why this matters most at scale—not in demos.
 ________________________________________
 
-Practice Prompt 9: Span-Friendly Safety
+### Practice Prompt 9: Span-Friendly Safety
 
 Ask your AI assistant:
 
@@ -202,7 +202,7 @@ Outcome:
 You should see how performance and safety are no longer opposing goals.
 ________________________________________
 
-Practice Prompt 10: Low-Level Power, Explicitly Scoped
+### Practice Prompt 10: Low-Level Power, Explicitly Scoped
 
 Ask your AI assistant:
 
@@ -223,7 +223,7 @@ Outcome:
 You should understand how C# offers power without weakening guarantees.
 ________________________________________
 
-Practice Prompt 11: Evolution Framework Evaluation
+### Practice Prompt 11: Evolution Framework Evaluation
 
 Ask your AI assistant:
 
@@ -244,7 +244,7 @@ Outcome:
 You should be able to defend C# 11 as a structural hardening release.
 ________________________________________
 
-Final Reflection Prompt
+### Final Reflection Prompt
 
 Ask your AI assistant:
 
@@ -255,7 +255,7 @@ Outcome:
 You should clearly articulate why C# 11 makes the compiler a guardian of intent, not just a translator.
 ________________________________________
 
-Key Takeaways Reinforced by Practice
+## Key Takeaways Reinforced by Practice
 
 •	Correctness is encoded, not assumed
 
